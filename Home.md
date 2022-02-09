@@ -35,6 +35,21 @@ a.add_to_cohort(sample_id=function_to_process())
 
 ```
 
+## Sample code to remove a existing sample from a cohort
+
+```python
+
+a = get_cohort(workspace_id="<workspace_id>", workspace_path="path/in/workspace")
+
+def function_to_process():
+    # logic for filtering the sample id
+    return ["sample-id",...]
+
+a.remove_from_cohort(sample_id=['sample-id1', 'sample-id2'])
+
+```
+
+
 # Notebook samples 
 1. For mutation data combine gct row metadata 
 2. For trans some thing to viz
